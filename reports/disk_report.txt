@@ -2,6 +2,11 @@ SERVER DISK USAGE REPORT
 ========================
 OK: web01 is at 45% disk usage
 WARNING: web02 is at 82% disk usage
-WARNING: db01 is at 91% disk usage
+CRITICAL: db01 is at 91% disk usage
 OK: cache01 is at 63% disk usage
 OK: backup01 is at 77% disk usage
+========================
+Total Servers Checked: 5
+Average Usage: 71.60%
+Warnings: 1
+Critical Alerts: 1
